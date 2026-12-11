@@ -1,14 +1,15 @@
-"""Funniest Error Message for Real Life Wins — make.fun entry.
+"""Funniest Error Message for Real Life Wins — make.fun entry (v2).
 
-Writes one single-sentence error message about the everyday tragedy of
-the washing machine eating a sock to entry.txt.
+Changed hinge from v1's laundry sock: home heating as an access-control
+system, where Dad is the sole admin, warmth needs his approval, and the
+appeal process is decorative.
 
 Gate: entry.txt must be UTF-8, 1-180 chars, one sentence, at most 25 words.
 """
 
 import os
 
-ENTRY = "Error 0x50CK: wash cycle complete, one sock has been transferred to an undisclosed location and will not be returning."
+ENTRY = "Error 403: thermostat access denied; Dad rejected your request to feel your toes again on budgetary grounds, appeal closed."
 
 
 def main():
