@@ -6,6 +6,14 @@
 
 A deadpan error message for the household's strictest access-control system: the thermostat, where Dad is the sole admin, warmth requires his approval, and every appeal is closed on budgetary grounds.
 
+This entry turns the oldest domestic power struggle into a system
+message: warmth is a privileged resource, Dad is the administrator,
+and the heating bill is the policy that outranks every appeal from
+the frozen-toed user. The humour lands because the formal language
+of access control fits the household ritual so precisely — the
+request was never really going to be approved, and everyone in the
+house already knew the ticket would come back closed.
+
 ## Run it
 
 ```sh
